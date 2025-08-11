@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "titulo": "Bolo de Fubá",
+    "autor": "Mateus Conceição da Silva",
+    "data": "2025-08-01",
+    "conteudo": "Receita clássica de bolo de fubá, simples e delicioso, perfeito para o café da tarde."
+  },
+  {
+    "id": 2,
+    "titulo": "Bolo de Cenoura",
+    "autor": "Mateus Conceição da Silva",
+    "data": "2025-08-02",
+    "conteudo": "Um bolo fofinho de cenoura com cobertura de chocolate, irresistível!"
+  },
+  {
+    "id": 3,
+    "titulo": "Bolo de Milho",
+    "autor": "Mateus Conceição da Silva",
+    "data": "2025-08-03",
+    "conteudo": "Bolo de milho cremoso, com sabor tradicional e textura macia."
+  },
+  {
+    "id": 4,
+    "titulo": "Bolo de Chocolate",
+    "autor": "Mateus Conceição da Silva",
+    "data": "2025-08-04",
+    "conteudo": "Bolo de chocolate intenso, perfeito para os amantes de chocolate."
+  },
+  {
+    "id": 5,
+    "titulo": "Bolo de Banana",
+    "autor": "Mateus Conceição da Silva",
+    "data": "2025-08-05",
+    "conteudo": "Bolo de banana com especiarias, delicioso e aromático."
+  },
+  {
+    "id": 6,
+    "titulo": "Bolo de Maçã",
+    "autor": "Mateus Conceição da Silva",
+    "data": "2025-08-06",
+    "conteudo": "Bolo de maçã com canela, perfeito para os dias mais fresquinhos."
+  },
+  {
+    "id": 7,
+    "titulo": "Bolo Formigueiro",
+    "autor": "Mateus Conceição da Silva",
+    "data": "2025-08-07",
+    "conteudo": "Bolo de baunilha com granulados de chocolate, um clássico irresistível."
+  },
+  {
+    "id": 8,
+    "titulo": "Bolo de Canela",
+    "autor": "Mateus Conceição da Silva",
+    "data": "2025-08-08",
+    "conteudo": "Bolo aromático de canela, perfeito para acompanhar um café quentinho."
+  }
+]

@@ -1,0 +1,51 @@
+.container {
+  max-width: 720px;
+  margin: 2rem auto;
+  padding: 1rem;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fff8f0;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  color: #5a3e1b;
+}
+
+.container h1 {
+  font-family: "Georgia", serif;
+  font-weight: 700;
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  color: #a85c12;
+}
+
+.container ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.container li {
+  margin-bottom: 1rem;
+}
+
+.container a {
+  text-decoration: none;
+  color: #bf6e00;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.container a:hover {
+  color: #d99733;
+}
+
+.article-meta {
+  font-style: italic;
+  margin-bottom: 1.5rem;
+  color: #8b6c2f;
+}
+
+.container article {
+  line-height: 1.6;
+  font-size: 1.125rem;
+}
+
+
